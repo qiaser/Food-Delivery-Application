@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "479658912704",
+    "project_id": "food-delivery-8849e",
+    "storage_bucket": "food-delivery-8849e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479658912704:android:e39ba8a12c700ab8f43625",
+        "android_client_info": {
+          "package_name": "com.example.fooddelivery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "479658912704-athj0cl2kiom6gnlpogtmlmdn4pd5lfe.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fooddelivery",
+            "certificate_hash": "78c0c0d5951bd8ecf96a3228046dcdc4e61ff42a"
+          }
+        },
+        {
+          "client_id": "479658912704-u838bva7bc9li8pnqqruq0r0hg0rd1ha.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAma_Tlf4x58tOvVxUFNtzAGuxAyt4iUts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "479658912704-u838bva7bc9li8pnqqruq0r0hg0rd1ha.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
